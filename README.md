@@ -17,6 +17,44 @@
 
 ![ESP32-S3 实时采集画面，显示三个幅度指标、峰值幅度随时间的变化和 56 个子载波的轨迹](docs/images/csi-desk-live-subcarriers.png)
 
+以下四张截图来自同一次 ESP32-S3 实时采集。点击页名可展开查看。
+
+<details>
+<summary>CSI 幅度曲面</summary>
+
+三项读数分别为曲面高度差、时间变化均方根和频域粗糙度。绿色曲线显示最近 10 秒的时间变化均方根。下方曲面展示最近 96 个数据包在各子载波上的幅度。
+
+![CSI 幅度曲面实时采集截图，包含三项指标、时间变化均方根趋势和分页主图](docs/images/csi-desk-live-surface.png)
+
+</details>
+
+<details>
+<summary>信道轮廓偏差</summary>
+
+三项读数分别为均方根偏差、最大绝对偏差和超阈值频点占比。绿色曲线显示最近 10 秒的均方根偏差。下方主图展示各子载波相对近期基线的偏差，显示增益为 5 倍。
+
+![信道轮廓偏差实时采集截图，包含三项指标、均方根偏差趋势和分页主图](docs/images/csi-desk-live-profile.png)
+
+</details>
+
+<details>
+<summary>I/Q 星座</summary>
+
+三项读数分别为I 中心、Q 中心和点云离散半径。绿色曲线显示最近 10 秒的点云离散半径。下方星座图展示最近 1 秒的复数采样点。
+
+![I/Q 星座实时采集截图，包含三项指标、点云离散半径趋势和分页主图](docs/images/csi-desk-live-iq.png)
+
+</details>
+
+<details>
+<summary>相对相位轨迹</summary>
+
+三项读数分别为圆周集中度、圆周离散度和相邻帧相位变化。绿色曲线显示最近 10 秒的相邻帧相位变化。下方主图展示去除公共旋转和线性相位斜坡后的相位轨迹。
+
+![相对相位轨迹实时采集截图，包含三项指标、相邻帧相位变化趋势和分页主图](docs/images/csi-desk-live-phase.png)
+
+</details>
+
 用于 Windows x64 的中英文 Wi-Fi CSI 采集与回放工具，附配套 ESP32-S3 固件源码。桌面端通过 USB 串口烧录固件和配置 2.4 GHz Wi-Fi，通过局域网接收原始 CSI 帧。电脑与开发板需要网络互通。
 
 ## 源码入口
