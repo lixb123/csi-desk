@@ -6,6 +6,12 @@
 
 顶部的“中文 / English”可以在接收过程中切换。上次使用的串口、设备地址和语言保存在当前用户的 LocalAppData/ESPectre/CSI Desktop 下。点击“停止预览”会断开本窗口的数据流。
 
+## 无需 ESP32，回放内置示例
+
+1. 完整解压桌面端 ZIP。示例记录已在 `ESPectre-CSI.exe` 旁的 `CSI-Replay-Sample` 文件夹中，请将其中四个文件保存在一起。
+2. 双击 `ESPectre-CSI.exe`，点击「打开采集记录」，选择 `CSI-Replay-Sample/session.csi.json`。
+3. 点击「播放」即可离线查看这段 4.944 秒的真实 CSI 记录。可暂停或拖动时间轴查看指定时刻。
+
 ## 首次使用和固件烧录
 
 1. 将 Windows x64 发布 ZIP 完整解压到本地文件夹，再双击 EXE。推荐 Windows 10/11 x64、.NET Framework 4.8 或更新版本，以及 Microsoft Edge WebView2 Runtime。缺少界面运行库时，安装 [Microsoft WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/#download)。程序已内嵌乐鑫 esptool 5.1.0，可离线烧录；使用者无需安装 Python、ESP-IDF、Arduino IDE 或命令行工具。

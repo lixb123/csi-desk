@@ -1,8 +1,8 @@
 # CSI Desk
 
-**[下载 Windows x64 桌面端（ZIP，v1.0.2）](https://github.com/lixb123/csi-desk/releases/download/v1.0.2/CSI-Desk-v1.0.2-Windows-x64.zip)** · **[下载示例回放 ZIP](https://github.com/lixb123/csi-desk/releases/download/v1.0.2/CSI-Desk-Replay-Sample-v1.zip)** · [查看最新发布](https://github.com/lixb123/csi-desk/releases/latest)
+**[下载 Windows x64 桌面端（ZIP，v1.0.3）](https://github.com/lixb123/csi-desk/releases/download/v1.0.3/CSI-Desk-v1.0.3-Windows-x64.zip)** · **[下载示例回放 ZIP](https://github.com/lixb123/csi-desk/releases/download/v1.0.3/CSI-Desk-Replay-Sample-v1.zip)** · [查看最新发布](https://github.com/lixb123/csi-desk/releases/latest)
 
-没有 ESP32 也可以下载示例体验回放
+没有 ESP32 也可以下载示例体验回放。桌面端 ZIP 已内置示例，只需下载这一个包。
 
 **简体中文** · [English](README.en.md)
 
@@ -44,7 +44,7 @@
 
 5. **回放采集记录。** 点击「打开采集记录」，进入第 4 步选择的保存目录，打开要回看的那次录制对应的 `CSI-…` 子文件夹，选择其中的 `session.csi.json`。点击「播放」开始回放，可随时暂停或拖动时间轴跳到指定时刻。离线回放无需连接 ESP32。
 
-   **没有 ESP32 也可以试用。** [下载实采回放示例 ZIP（4.944 秒）](https://github.com/lixb123/csi-desk/releases/download/v1.0.2/CSI-Desk-Replay-Sample-v1.zip)，完整解压。在桌面端点击「打开采集记录」，选择 `CSI-Replay-Sample/session.csi.json`，再点击「播放」。
+   **没有 ESP32 也可以试用。** 完整解压桌面端 ZIP，点击「打开采集记录」，进入 EXE 旁的 `CSI-Replay-Sample` 文件夹，选择 `session.csi.json`，再点击「播放」。这段 4.944 秒的[示例记录也可单独下载](https://github.com/lixb123/csi-desk/releases/download/v1.0.3/CSI-Desk-Replay-Sample-v1.zip)。
 
    <details>
    <summary>采集回放界面</summary>

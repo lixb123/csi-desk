@@ -1,8 +1,8 @@
 # CSI Desk
 
-**[Download the Windows x64 desktop app (ZIP, v1.0.2)](https://github.com/lixb123/csi-desk/releases/download/v1.0.2/CSI-Desk-v1.0.2-Windows-x64.zip)** · **[Download the sample recording (ZIP)](https://github.com/lixb123/csi-desk/releases/download/v1.0.2/CSI-Desk-Replay-Sample-v1.zip)** · [Latest release](https://github.com/lixb123/csi-desk/releases/latest)
+**[Download the Windows x64 desktop app (ZIP, v1.0.3)](https://github.com/lixb123/csi-desk/releases/download/v1.0.3/CSI-Desk-v1.0.3-Windows-x64.zip)** · **[Download the sample recording (ZIP)](https://github.com/lixb123/csi-desk/releases/download/v1.0.3/CSI-Desk-Replay-Sample-v1.zip)** · [Latest release](https://github.com/lixb123/csi-desk/releases/latest)
 
-You can try offline replay without an ESP32. Download both ZIPs and follow steps 1 and 5 below.
+You can try offline replay without an ESP32. The desktop ZIP includes a sample recording. Download it and follow steps 1 and 5 below.
 
 [简体中文](README.md) · **English**
 
@@ -46,7 +46,7 @@ CSI Desk is a bilingual Windows app for recording and replaying Wi-Fi channel st
 
 5. **Replay a recording.** Click **Open recording**, browse to the destination from step 4, open the `CSI-…` subfolder for the session you want, and select `session.csi.json`. Click **Play**, pause at any point, or drag the timeline to a particular moment. Replay works offline.
 
-   **Try the sample without hardware.** Extract the [sample recording ZIP (4.944 seconds)](https://github.com/lixb123/csi-desk/releases/download/v1.0.2/CSI-Desk-Replay-Sample-v1.zip). In the desktop app, click **Open recording**, select `CSI-Replay-Sample/session.csi.json`, and click **Play**.
+   **Try the included sample without hardware.** Extract the desktop ZIP. Click **Open recording**, open the `CSI-Replay-Sample` folder beside the EXE, select `session.csi.json`, and click **Play**. The [recording is also available separately](https://github.com/lixb123/csi-desk/releases/download/v1.0.3/CSI-Desk-Replay-Sample-v1.zip).
 
    <details>
    <summary>Recording playback</summary>

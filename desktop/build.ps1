@@ -56,6 +56,7 @@ foreach($name in 'flasher_args.json','bootloader/bootloader.bin','partition_tabl
     New-Item -ItemType Directory -Force -Path (Split-Path $dest) | Out-Null
     Copy-Item -LiteralPath (Join-Path $FirmwareDirectory $name) -Destination $dest
 }
+Expand-Archive -LiteralPath (Join-Path $PSScriptRoot 'samples/CSI-Desk-Replay-Sample-v1.zip') -DestinationPath $bin -Force
 foreach($guide in 'README.md','README.en.md'){
     $markdown=Read-Text (Join-Path $PSScriptRoot $guide)
     foreach($match in [regex]::Matches($markdown,'!\[[^\]]*\]\(\.\./docs/(images/(?:en/)?[a-z0-9-]+\.png)\)')){

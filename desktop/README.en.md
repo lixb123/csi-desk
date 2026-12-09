@@ -6,7 +6,7 @@ Extract the entire desktop ZIP into a local folder and open **ESPectre-CSI.exe**
 
 ## Try replay without an ESP32
 
-1. Download the [sample recording ZIP](https://github.com/lixb123/csi-desk/releases/latest/download/CSI-Desk-Replay-Sample-v1.zip) and extract it. Keep its four files together in the `CSI-Replay-Sample` folder.
+1. Extract the entire desktop ZIP. The sample is included in the `CSI-Replay-Sample` folder beside `ESPectre-CSI.exe`. Keep all four recording files together.
 2. In the desktop app, click **Open recording** and select `CSI-Replay-Sample/session.csi.json`.
 3. Click **Play**. Drag the timeline to seek, or click **Pause** to inspect a reading. Switch tabs to explore the same moment in different views. Click **Exit replay** to return to the capture interface.
 
