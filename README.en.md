@@ -1,6 +1,6 @@
 # CSI Desk
 
-**[Download the Windows x64 desktop app (ZIP, v1.0.1)](https://github.com/lixb123/csi-desk/releases/download/v1.0.1/CSI-Desk-v1.0.1-Windows-x64.zip)** · **[Download the sample recording (ZIP)](https://github.com/lixb123/csi-desk/releases/download/v1.0.1/CSI-Desk-Replay-Sample-v1.zip)** · [Latest release](https://github.com/lixb123/csi-desk/releases/latest)
+**[Download the Windows x64 desktop app (ZIP, v1.0.2)](https://github.com/lixb123/csi-desk/releases/download/v1.0.2/CSI-Desk-v1.0.2-Windows-x64.zip)** · **[Download the sample recording (ZIP)](https://github.com/lixb123/csi-desk/releases/download/v1.0.2/CSI-Desk-Replay-Sample-v1.zip)** · [Latest release](https://github.com/lixb123/csi-desk/releases/latest)
 
 You can try offline replay without an ESP32. Download both ZIPs and follow steps 1 and 5 below.
 
@@ -10,7 +10,7 @@ CSI Desk is a bilingual Windows app for recording and replaying Wi-Fi channel st
 
 ## Quick start
 
-1. **Extract and launch the app.** On Windows 10 or 11 x64, extract the entire desktop ZIP, keep the `firmware` folder beside `ESPectre-CSI.exe`, and double-click the EXE. Select **English** at the top of the window.
+1. **Extract and launch the app.** On Windows 10 or 11 x64, extract the entire desktop ZIP, keep the `firmware` folder beside `ESPectre-CSI.exe`, and double-click the EXE. Select **English** at the top of the window. Open `README.en.html` beside the EXE for the illustrated offline guide.
 2. **Select the port and flash the firmware.** Connect the ESP32-S3 with a USB data cable, select its COM port under **Device port**, and click **Flash firmware…**. The app loads all four images. The bundled firmware targets an ESP32-S3 with Octal Flash and UART0. Check the board and port before confirming the write.
 
    <details>
@@ -46,7 +46,7 @@ CSI Desk is a bilingual Windows app for recording and replaying Wi-Fi channel st
 
 5. **Replay a recording.** Click **Open recording**, browse to the destination from step 4, open the `CSI-…` subfolder for the session you want, and select `session.csi.json`. Click **Play**, pause at any point, or drag the timeline to a particular moment. Replay works offline.
 
-   **Try the sample without hardware.** Extract the [sample recording ZIP (4.944 seconds)](https://github.com/lixb123/csi-desk/releases/download/v1.0.1/CSI-Desk-Replay-Sample-v1.zip). In the desktop app, click **Open recording**, select `CSI-Replay-Sample/session.csi.json`, and click **Play**.
+   **Try the sample without hardware.** Extract the [sample recording ZIP (4.944 seconds)](https://github.com/lixb123/csi-desk/releases/download/v1.0.2/CSI-Desk-Replay-Sample-v1.zip). In the desktop app, click **Open recording**, select `CSI-Replay-Sample/session.csi.json`, and click **Play**.
 
    <details>
    <summary>Recording playback</summary>

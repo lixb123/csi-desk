@@ -57,7 +57,23 @@ foreach($name in 'flasher_args.json','bootloader/bootloader.bin','partition_tabl
     Copy-Item -LiteralPath (Join-Path $FirmwareDirectory $name) -Destination $dest
 }
 foreach($guide in 'README.md','README.en.md'){
-    [IO.File]::WriteAllText((Join-Path $bin $guide),(Read-Text (Join-Path $PSScriptRoot $guide)),[Text.UTF8Encoding]::new($true))
+    $markdown=Read-Text (Join-Path $PSScriptRoot $guide)
+    foreach($match in [regex]::Matches($markdown,'!\[[^\]]*\]\(\.\./docs/(images/(?:en/)?[a-z0-9-]+\.png)\)')){
+        $relative=$match.Groups[1].Value
+        $dest=Join-Path $bin $relative
+        New-Item -ItemType Directory -Force -Path (Split-Path $dest) | Out-Null
+        Copy-Item -LiteralPath (Join-Path "$repo/docs" $relative) -Destination $dest
+    }
+    $markdown=$markdown.Replace('](../docs/images/','](images/')
+    [IO.File]::WriteAllText((Join-Path $bin $guide),$markdown,[Text.UTF8Encoding]::new($true))
+}
+if($PSVersionTable.PSVersion.Major -ge 7){
+    & "$PSScriptRoot/build-guide-html.ps1" $bin
+}elseif(Get-Command pwsh -ErrorAction SilentlyContinue){
+    & pwsh -NoProfile -File "$PSScriptRoot/build-guide-html.ps1" $bin
+    if($LASTEXITCODE){throw 'Offline HTML guide build failed'}
+}else{
+    Write-Warning 'Illustrated Markdown guides are ready. Use PowerShell 7 to also generate the double-clickable HTML guides.'
 }
 Copy-Item -LiteralPath "$toolDir/LICENSE" -Destination (Join-Path $bin 'esptool-LICENSE.txt')
 Copy-Item -LiteralPath "$repo/LICENSE" -Destination (Join-Path $bin 'ESPectre-LICENSE.txt')

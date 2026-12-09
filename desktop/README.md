@@ -9,17 +9,32 @@
 ## 首次使用和固件烧录
 
 1. 将 Windows x64 发布 ZIP 完整解压到本地文件夹，再双击 EXE。推荐 Windows 10/11 x64、.NET Framework 4.8 或更新版本，以及 Microsoft Edge WebView2 Runtime。缺少界面运行库时，安装 [Microsoft WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/#download)。程序已内嵌乐鑫 esptool 5.1.0，可离线烧录；使用者无需安装 Python、ESP-IDF、Arduino IDE 或命令行工具。
+
+   ![CSI Desk 中文界面处于待连接状态，顶部可选择设备串口、烧录固件和配置 Wi-Fi，下一行可开始录制并选择保存目录](../docs/images/csi-desk-quick-start.png)
+
 2. 用 USB 数据线接入板子，选择其 COM 口并点击顶部“烧录固件…”。若端口没有出现，检查数据线，并按开发板的 USB 转串口芯片安装驱动后点击“刷新”。[乐鑫串口连接说明](https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/get-started/establish-serial-connection.html)
 3. 点击“选择固件文件夹…”，选择包含 `flasher_args.json` 和该清单引用的所有 `.bin` 的 ESP-IDF 构建目录。随包的 `firmware/ESP32-S3` 是本工程在 UART0、ESP32-S3 上验证的 ESPectre Native 固件。更换板型前，准备与该板芯片、闪存和串口配置匹配的固件目录。单独的应用 BIN 不含烧录地址，此入口需要配套清单。
 4. 核对窗口中的 COM 口、芯片、镜像和地址，再点击“烧录至 COM…”并确认。烧录会覆盖列出的闪存区域，包括清单中指定的引导程序和分区表。完成后查看结果日志。如要比较板上内容，点击“校验板上固件”。校验也会使板子进入下载模式并复位。预览、录制和回放期间烧录入口会暂时禁用。
+
+   ![ESP32-S3 固件烧录窗口，列出四个镜像、写入地址和目标串口](../docs/images/csi-desk-firmware-dialog.png)
+
 5. 烧录成功后，程序会打开同一串口的 Wi-Fi 配网窗口。已刷好固件的板子也可直接在顶部选择 COM 口并点击“Wi-Fi 配网…”。输入 2.4 GHz Wi-Fi 名称与密码，开放网络的密码留空，然后点击“连接 Wi-Fi”。密码只通过选中的串口发送，不写入电脑上的偏好设置、日志或采集文件。
+
+   ![串口配网窗口，包含 Wi-Fi 名称、密码输入框和连接按钮](../docs/images/csi-desk-wifi-dialog.png)
+
 6. 板子确认连接后，点击“实时预览”或“采集并录制”。录制时可选择保存目录。实时 CSI 通过局域网传输，电脑需能访问板子的局域网地址。回放已有记录无需连接板子。
 
 ## 采集与回放
 
 1. 在“采集并录制”旁填写设备、房间和人员信息，可按需留空。点击“选择目录”，选定保存位置。
 2. 点击“采集并录制”。程序会连接设备，也可以在预览中途开始录制。点击“结束并保存”会保存本次记录并继续预览。停止预览或正常关闭窗口也会结束录制。
+
+   ![ESP32-S3 正在录制 CSI，界面显示保存位置、本次记录的子文件夹和红色的结束并保存按钮](../docs/images/csi-desk-recording.png)
+
 3. 点击“打开采集记录”，从任意磁盘选取该次采集目录中的 `session.csi.json`。离线回放支持播放、暂停和拖动时间轴定位。回放时可以切换五个分页、公共趋势和界面语言。
+
+   ![真实 CSI 采集记录的回放界面，显示播放按钮、时间轴滑块、当前时间和总时长](../docs/images/csi-desk-replay.png)
+
 
 每次录制在所选位置新建一个独立目录。请把以下四个文件一起保存或移动。
 
@@ -50,6 +65,64 @@
 | 子带秩序滞后差 | chan_shape_subband_kendall_lag_excess |
 
 五个分页与官网 CSI Visualizer 使用同一套绘图函数。分页指标的定义在数值下方显示。轮廓偏差、相对相位两页都按原尺度给出数值。两页图中的 5 倍显示增益只用于绘图。
+
+### 实时采集截图
+
+点击视图名称，查看对应的实测数值和时间曲线。
+
+<details>
+<summary>公共测量趋势 · 14 项指标与平均 CSI 幅度曲线</summary>
+
+上方同时显示 14 项公共指标的当前读数。图中选中「平均 CSI 幅度」，下方绿色曲线显示该指标最近 30 秒的变化。点击其他指标卡片即可切换曲线。
+
+![ESP32-S3 实时采集中的 14 项公共指标读数及平均 CSI 幅度最近 30 秒的时间曲线](../docs/images/csi-desk-live-shared-trends.png)
+
+</details>
+
+<details>
+<summary>子载波幅度</summary>
+
+下图截自 ESP32-S3 实时采集时的「子载波幅度」页。上方三项读数分别为平均幅度、峰值幅度和频域变异系数。绿色曲线显示最近 10 秒的峰值幅度，底部每条彩色轨迹对应一个子载波。
+
+![ESP32-S3 实时采集画面，显示三个幅度指标、峰值幅度随时间的变化和 56 个子载波的轨迹](../docs/images/csi-desk-live-subcarriers.png)
+
+</details>
+
+<details>
+<summary>CSI 幅度曲面</summary>
+
+三项读数分别为曲面高度差、时间变化均方根和频域粗糙度。绿色曲线显示最近 10 秒的时间变化均方根。下方曲面展示最近 96 个数据包在各子载波上的幅度。
+
+![CSI 幅度曲面实时采集截图，包含三项指标、时间变化均方根趋势和分页主图](../docs/images/csi-desk-live-surface.png)
+
+</details>
+
+<details>
+<summary>信道轮廓偏差</summary>
+
+三项读数分别为均方根偏差、最大绝对偏差和超阈值频点占比。绿色曲线显示最近 10 秒的均方根偏差。下方主图展示各子载波相对近期基线的偏差，显示增益为 5 倍。
+
+![信道轮廓偏差实时采集截图，包含三项指标、均方根偏差趋势和分页主图](../docs/images/csi-desk-live-profile.png)
+
+</details>
+
+<details>
+<summary>I/Q 星座</summary>
+
+三项读数分别为I 中心、Q 中心和点云离散半径。绿色曲线显示最近 10 秒的点云离散半径。下方星座图展示最近 1 秒的复数采样点。
+
+![I/Q 星座实时采集截图，包含三项指标、点云离散半径趋势和分页主图](../docs/images/csi-desk-live-iq.png)
+
+</details>
+
+<details>
+<summary>相对相位轨迹</summary>
+
+三项读数分别为圆周集中度、圆周离散度和相邻帧相位变化。绿色曲线显示最近 10 秒的相邻帧相位变化。下方主图展示去除公共旋转和线性相位斜坡后的相位轨迹。
+
+![相对相位轨迹实时采集截图，包含三项指标、相邻帧相位变化趋势和分页主图](../docs/images/csi-desk-live-phase.png)
+
+</details>
 
 ## 构建
 

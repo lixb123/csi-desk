@@ -1,6 +1,6 @@
 # CSI Desk
 
-**[下载 Windows x64 桌面端（ZIP，v1.0.1）](https://github.com/lixb123/csi-desk/releases/download/v1.0.1/CSI-Desk-v1.0.1-Windows-x64.zip)** · **[下载示例回放 ZIP](https://github.com/lixb123/csi-desk/releases/download/v1.0.1/CSI-Desk-Replay-Sample-v1.zip)** · [查看最新发布](https://github.com/lixb123/csi-desk/releases/latest)
+**[下载 Windows x64 桌面端（ZIP，v1.0.2）](https://github.com/lixb123/csi-desk/releases/download/v1.0.2/CSI-Desk-v1.0.2-Windows-x64.zip)** · **[下载示例回放 ZIP](https://github.com/lixb123/csi-desk/releases/download/v1.0.2/CSI-Desk-Replay-Sample-v1.zip)** · [查看最新发布](https://github.com/lixb123/csi-desk/releases/latest)
 
 没有 ESP32 也可以下载示例体验回放
 
@@ -8,7 +8,7 @@
 
 ## 首次采集
 
-1. **下载并解压。** 在 Windows 10/11 x64 上完整解压上方 ZIP，保留 EXE 旁的 `firmware` 文件夹，双击 `ESPectre-CSI.exe`。
+1. **下载并解压。** 在 Windows 10/11 x64 上完整解压上方 ZIP，保留 EXE 旁的 `firmware` 文件夹，双击 `ESPectre-CSI.exe`。解压后可双击同目录的 `README.html`，离线对照中文截图操作。
 2. **选串口并烧录。** 用 USB 数据线连接 ESP32-S3，在「设备串口」中选择对应的 COM 口，点击「烧录固件…」。程序会自动载入四个镜像。随包固件适用于 Octal Flash、UART0 配置的 ESP32-S3，核对板型和端口后确认烧录。
 
    <details>
@@ -44,7 +44,7 @@
 
 5. **回放采集记录。** 点击「打开采集记录」，进入第 4 步选择的保存目录，打开要回看的那次录制对应的 `CSI-…` 子文件夹，选择其中的 `session.csi.json`。点击「播放」开始回放，可随时暂停或拖动时间轴跳到指定时刻。离线回放无需连接 ESP32。
 
-   **没有 ESP32 也可以试用。** [下载实采回放示例 ZIP（4.944 秒）](https://github.com/lixb123/csi-desk/releases/download/v1.0.1/CSI-Desk-Replay-Sample-v1.zip)，完整解压。在桌面端点击「打开采集记录」，选择 `CSI-Replay-Sample/session.csi.json`，再点击「播放」。
+   **没有 ESP32 也可以试用。** [下载实采回放示例 ZIP（4.944 秒）](https://github.com/lixb123/csi-desk/releases/download/v1.0.2/CSI-Desk-Replay-Sample-v1.zip)，完整解压。在桌面端点击「打开采集记录」，选择 `CSI-Replay-Sample/session.csi.json`，再点击「播放」。
 
    <details>
    <summary>采集回放界面</summary>
