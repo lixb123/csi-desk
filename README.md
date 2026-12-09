@@ -17,6 +17,15 @@
 
 ![ESP32-S3 实时采集画面，显示三个幅度指标、峰值幅度随时间的变化和 56 个子载波的轨迹](docs/images/csi-desk-live-subcarriers.png)
 
+<details>
+<summary>公共测量趋势 · 14 项指标与平均 CSI 幅度曲线</summary>
+
+上方同时显示 14 项公共指标的当前读数。图中选中「平均 CSI 幅度」，下方绿色曲线显示该指标最近 30 秒的变化。点击其他指标卡片即可切换曲线。
+
+![ESP32-S3 实时采集中的 14 项公共指标读数及平均 CSI 幅度最近 30 秒的时间曲线](docs/images/csi-desk-live-shared-trends.png)
+
+</details>
+
 以下四张截图来自同一次 ESP32-S3 实时采集。点击页名可展开查看。
 
 <details>
