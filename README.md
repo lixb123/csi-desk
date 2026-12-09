@@ -1,5 +1,14 @@
 # CSI Desk
 
+**[下载 Windows x64 桌面端（ZIP，v1.0.0）](https://github.com/lixb123/csi-desk/releases/download/v1.0.0/CSI-Desk-v1.0.0-Windows-x64.zip)** · [查看最新发布](https://github.com/lixb123/csi-desk/releases/latest)
+
+## 首次采集
+
+1. **下载并解压。** 在 Windows 10/11 x64 上完整解压上方 ZIP，保留 EXE 旁的 `firmware` 文件夹，双击 `ESPectre-CSI.exe`。
+2. **选串口并烧录。** 用 USB 数据线连接 ESP32-S3，在「设备串口」中选择对应的 COM 口，点击「烧录固件…」。程序会自动载入四个镜像。随包固件适用于 Octal Flash、UART0 配置的 ESP32-S3，核对板型和端口后确认烧录。
+3. **配置 Wi-Fi。** 烧录成功后，在弹出的窗口输入 2.4 GHz Wi-Fi 名称和密码，点击「连接 Wi-Fi」。已刷好配套固件的板子可以选好串口后直接点击「Wi-Fi 配网…」。
+4. **开始采集。** 确认电脑与开发板局域网互通，点击「实时预览」查看曲线。要保存数据，点击「选择目录」，再点「采集并录制」，完成后点「结束并保存」。
+
 用于 Windows x64 的中英文 Wi-Fi CSI 采集与回放工具，附配套 ESP32-S3 固件源码。桌面端通过 USB 串口烧录固件和配置 2.4 GHz Wi-Fi，通过局域网接收原始 CSI 帧。电脑与开发板需要网络互通。
 
 ## 源码入口
