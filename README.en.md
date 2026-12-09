@@ -10,7 +10,7 @@ CSI Desk is a bilingual Windows app for recording and replaying Wi-Fi channel st
 
 ## Quick start
 
-1. **Extract and launch the app.** On Windows 10 or 11 x64, extract the entire desktop ZIP, keep the `firmware` folder beside `ESPectre-CSI.exe`, and double-click the EXE. Select **English** at the top of the window. The screenshots below show the Chinese interface.
+1. **Extract and launch the app.** On Windows 10 or 11 x64, extract the entire desktop ZIP, keep the `firmware` folder beside `ESPectre-CSI.exe`, and double-click the EXE. Select **English** at the top of the window.
 2. **Select the port and flash the firmware.** Connect the ESP32-S3 with a USB data cable, select its COM port under **Device port**, and click **Flash firmware…**. The app loads all four images. The bundled firmware targets an ESP32-S3 with Octal Flash and UART0. Check the board and port before confirming the write.
 
    <details>
@@ -18,7 +18,7 @@ CSI Desk is a bilingual Windows app for recording and replaying Wi-Fi channel st
 
    The example uses COM11. Check the port in the window title and the four images and addresses in the list, then click **Flash to** followed by your port number.
 
-   ![Firmware dialog showing the ESP32-S3 target, four image files, flash addresses, and selected port](docs/images/csi-desk-firmware-dialog.png)
+   ![Firmware dialog showing the ESP32-S3 target, four image files, flash addresses, and selected port](docs/images/en/csi-desk-firmware-dialog.png)
 
    </details>
 
@@ -29,7 +29,7 @@ CSI Desk is a bilingual Windows app for recording and replaying Wi-Fi channel st
 
    Enter the network name (SSID) in the first field and the password in the second. Leave the password blank for an open network.
 
-   ![Serial Wi-Fi setup dialog with network name, password, and connect button](docs/images/csi-desk-wifi-dialog.png)
+   ![Serial Wi-Fi setup dialog with network name, password, and connect button](docs/images/en/csi-desk-wifi-dialog.png)
 
    </details>
 
@@ -40,7 +40,7 @@ CSI Desk is a bilingual Windows app for recording and replaying Wi-Fi channel st
 
    **Save location** shows the destination you selected. The status line below it shows the subfolder for the current recording. The red button at the upper left finishes and saves the session.
 
-   ![Active CSI recording with the destination folder, current session path, and finish button](docs/images/csi-desk-recording.png)
+   ![Active CSI recording with the destination folder, current session path, and finish button](docs/images/en/csi-desk-recording.png)
 
    </details>
 
@@ -53,7 +53,7 @@ CSI Desk is a bilingual Windows app for recording and replaying Wi-Fi channel st
 
    Playback is paused at 2.234 seconds in a 4.944-second session. Click **Play** to the left of the timeline to resume.
 
-   ![Real recording paused at 2.234 seconds with the play button, timeline, and duration visible](docs/images/csi-desk-replay.png)
+   ![Real recording paused at 2.234 seconds with the play button, timeline, and duration visible](docs/images/en/csi-desk-replay.png)
 
    </details>
 
@@ -76,7 +76,7 @@ CSI Desk is a bilingual Windows app for recording and replaying Wi-Fi channel st
 <details>
 <summary>Before connecting</summary>
 
-![Desktop app before connection with controls for port selection, flashing, Wi-Fi setup, and recording](docs/images/csi-desk-quick-start.png)
+![Desktop app before connection with controls for port selection, flashing, Wi-Fi setup, and recording](docs/images/en/csi-desk-quick-start.png)
 
 </details>
 
@@ -89,7 +89,7 @@ Expand a view to see measurements captured from an ESP32-S3. The desktop app sho
 
 The cards show the current values of all 14 shared metrics. The green curve shows **Mean CSI magnitude** over the last 30 seconds. Select another card to change the curve.
 
-![Fourteen shared measurements and a 30-second mean CSI magnitude trace](docs/images/csi-desk-live-shared-trends.png)
+![Fourteen shared measurements and a 30-second mean CSI magnitude trace](docs/images/en/csi-desk-live-shared-trends.png)
 
 </details>
 
@@ -98,7 +98,7 @@ The cards show the current values of all 14 shared metrics. The green curve show
 
 The cards show mean amplitude, peak amplitude, and spectral coefficient of variation. The green curve tracks peak amplitude over 10 seconds. Each colored trace below follows one of the 56 subcarriers.
 
-![Subcarrier metrics, peak amplitude history, and 56 individual amplitude traces](docs/images/csi-desk-live-subcarriers.png)
+![Subcarrier metrics, peak amplitude history, and 56 individual amplitude traces](docs/images/en/csi-desk-live-subcarriers.png)
 
 </details>
 
@@ -107,7 +107,7 @@ The cards show mean amplitude, peak amplitude, and spectral coefficient of varia
 
 The three metrics are surface range, temporal RMS change, and frequency roughness. The green curve tracks temporal RMS change over 10 seconds. The surface shows the amplitude across subcarriers for the latest 96 packets.
 
-![Surface metrics, temporal RMS change, and the CSI amplitude surface](docs/images/csi-desk-live-surface.png)
+![Surface metrics, temporal RMS change, and the CSI amplitude surface](docs/images/en/csi-desk-live-surface.png)
 
 </details>
 
@@ -116,7 +116,7 @@ The three metrics are surface range, temporal RMS change, and frequency roughnes
 
 The cards show RMS deviation, peak absolute deviation, and the percentage of tones above threshold. The green curve tracks RMS deviation over 10 seconds. The lower plot magnifies deviations from the recent baseline fivefold for visibility. The numeric metrics use the original scale.
 
-![Channel profile metrics, RMS deviation history, and the current profile against its baseline](docs/images/csi-desk-live-profile.png)
+![Channel profile metrics, RMS deviation history, and the current profile against its baseline](docs/images/en/csi-desk-live-profile.png)
 
 </details>
 
@@ -125,7 +125,7 @@ The cards show RMS deviation, peak absolute deviation, and the percentage of ton
 
 The cards show the I centroid, Q centroid, and RMS scatter radius. The green curve tracks scatter radius over 10 seconds. The constellation shows complex samples from the last second.
 
-![I/Q centroids, scatter radius history, and the constellation](docs/images/csi-desk-live-iq.png)
+![I/Q centroids, scatter radius history, and the constellation](docs/images/en/csi-desk-live-iq.png)
 
 </details>
 
@@ -134,7 +134,7 @@ The cards show the I centroid, Q centroid, and RMS scatter radius. The green cur
 
 The cards show circular concentration, circular dispersion, and mean phase step. The green curve tracks mean phase step over 10 seconds. The lower plot shows phase trails after removing common rotation and the linear phase ramp.
 
-![Phase metrics, mean phase step history, and relative phase trails](docs/images/csi-desk-live-phase.png)
+![Phase metrics, mean phase step history, and relative phase trails](docs/images/en/csi-desk-live-phase.png)
 
 </details>
 
