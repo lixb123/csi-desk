@@ -6,7 +6,27 @@
 
 1. **下载并解压。** 在 Windows 10/11 x64 上完整解压上方 ZIP，保留 EXE 旁的 `firmware` 文件夹，双击 `ESPectre-CSI.exe`。
 2. **选串口并烧录。** 用 USB 数据线连接 ESP32-S3，在「设备串口」中选择对应的 COM 口，点击「烧录固件…」。程序会自动载入四个镜像。随包固件适用于 Octal Flash、UART0 配置的 ESP32-S3，核对板型和端口后确认烧录。
+
+   <details>
+   <summary>固件烧录界面</summary>
+
+   图中以 COM11 为例。确认窗口标题是开发板对应的串口，列表中已载入四个镜像，再点击右下角的「烧录至」按钮。
+
+   ![ESP32-S3 固件烧录窗口，列出四个镜像、写入地址和目标串口](docs/images/csi-desk-firmware-dialog.png)
+
+   </details>
+
 3. **配置 Wi-Fi。** 烧录成功后，在弹出的窗口输入 2.4 GHz Wi-Fi 名称和密码，点击「连接 Wi-Fi」。已刷好配套固件的板子可以选好串口后直接点击「Wi-Fi 配网…」。
+
+   <details>
+   <summary>Wi-Fi 配网界面</summary>
+
+   在第一栏填写 2.4 GHz 网络名称，在第二栏填写密码，然后点击「连接 Wi-Fi」。开放网络的密码栏留空。
+
+   ![串口配网窗口，包含 Wi-Fi 名称、密码输入框和连接按钮](docs/images/csi-desk-wifi-dialog.png)
+
+   </details>
+
 4. **开始采集。** 确认电脑与开发板局域网互通，点击「实时预览」查看曲线。要保存数据，点击「选择目录」，再点「采集并录制」，完成后点「结束并保存」。
 
 <details>
