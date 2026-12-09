@@ -1,6 +1,6 @@
 # CSI Desk
 
-**[Download the Windows x64 desktop app (ZIP, v1.0.0)](https://github.com/lixb123/csi-desk/releases/download/v1.0.0/CSI-Desk-v1.0.0-Windows-x64.zip)** · **[Download the sample recording (ZIP)](https://github.com/lixb123/csi-desk/releases/download/v1.0.0/CSI-Desk-Replay-Sample-v1.zip)** · [Latest release](https://github.com/lixb123/csi-desk/releases/latest)
+**[Download the Windows x64 desktop app (ZIP, v1.0.1)](https://github.com/lixb123/csi-desk/releases/download/v1.0.1/CSI-Desk-v1.0.1-Windows-x64.zip)** · **[Download the sample recording (ZIP)](https://github.com/lixb123/csi-desk/releases/download/v1.0.1/CSI-Desk-Replay-Sample-v1.zip)** · [Latest release](https://github.com/lixb123/csi-desk/releases/latest)
 
 You can try offline replay without an ESP32. Download both ZIPs and follow steps 1 and 5 below.
 
@@ -46,7 +46,7 @@ CSI Desk is a bilingual Windows app for recording and replaying Wi-Fi channel st
 
 5. **Replay a recording.** Click **Open recording**, browse to the destination from step 4, open the `CSI-…` subfolder for the session you want, and select `session.csi.json`. Click **Play**, pause at any point, or drag the timeline to a particular moment. Replay works offline.
 
-   **Try the sample without hardware.** Extract the [sample recording ZIP (4.944 seconds)](https://github.com/lixb123/csi-desk/releases/download/v1.0.0/CSI-Desk-Replay-Sample-v1.zip). In the desktop app, click **Open recording**, select `CSI-Replay-Sample/session.csi.json`, and click **Play**.
+   **Try the sample without hardware.** Extract the [sample recording ZIP (4.944 seconds)](https://github.com/lixb123/csi-desk/releases/download/v1.0.1/CSI-Desk-Replay-Sample-v1.zip). In the desktop app, click **Open recording**, select `CSI-Replay-Sample/session.csi.json`, and click **Play**.
 
    <details>
    <summary>Recording playback</summary>
@@ -153,7 +153,7 @@ idf.py -C src/cpp/frontend/native/app -B "$PWD/build/firmware" -DIDF_TARGET=esp3
 .\desktop\build.ps1
 ```
 
-The Windows app and firmware are written to `desktop/dist/ESPectre-CSI-Trends-Windows-x64/`. Distribute the entire output folder together. End users need the WebView2 Runtime to run the app. [Detailed desktop guide (Chinese)](desktop/README.md)
+The Windows app and firmware are written to `desktop/dist/ESPectre-CSI-Trends-Windows-x64/`. Distribute the entire output folder together. End users need the WebView2 Runtime to run the app. [Desktop user guide](desktop/README.en.md)
 
 The bundled board profile uses Octal Flash, a 4 MB partition layout, and UART0 at 115200 baud. For other boards, check the chip, flash mode, and serial pins. To use another firmware build, select its folder containing `flasher_args.json` and the four images listed in it. Building produces the files. Writing them to the board requires confirmation in the flashing dialog.
 

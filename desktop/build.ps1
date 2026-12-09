@@ -56,7 +56,9 @@ foreach($name in 'flasher_args.json','bootloader/bootloader.bin','partition_tabl
     New-Item -ItemType Directory -Force -Path (Split-Path $dest) | Out-Null
     Copy-Item -LiteralPath (Join-Path $FirmwareDirectory $name) -Destination $dest
 }
-[IO.File]::WriteAllText((Join-Path $bin 'README.md'),(Read-Text "$PSScriptRoot/README.md").Replace('(dist/ESPectre-CSI-Trends-Windows-x64/ESPectre-CSI.exe)','(ESPectre-CSI.exe)'),[Text.UTF8Encoding]::new($true))
+foreach($guide in 'README.md','README.en.md'){
+    [IO.File]::WriteAllText((Join-Path $bin $guide),(Read-Text (Join-Path $PSScriptRoot $guide)),[Text.UTF8Encoding]::new($true))
+}
 Copy-Item -LiteralPath "$toolDir/LICENSE" -Destination (Join-Path $bin 'esptool-LICENSE.txt')
 Copy-Item -LiteralPath "$repo/LICENSE" -Destination (Join-Path $bin 'ESPectre-LICENSE.txt')
 Get-Item -LiteralPath $out | Select-Object FullName,Length

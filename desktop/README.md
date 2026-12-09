@@ -1,5 +1,7 @@
 # ESPectre CSI 桌面端
 
+**简体中文** · [English](README.en.md)
+
 双击 `ESPectre-CSI.exe`，在“设备串口”下拉框选择板子的 COM 口，再点“实时预览”。刚插入 USB 时可点“刷新”。每次启动采集，程序都会通过所选串口的 Improv 接口读取板子当前地址，随后释放串口，并通过 Wi-Fi 接收 CSI。只用网络连接时，可在下拉框选择“手动 IP”，输入局域网 IPv4 地址或 IP:端口，默认网络端口为 62587。电脑和 ESP32 必须网络互通，固件须支持 ESPectre Direct HTTP 的 CSI V8 原始流。程序内嵌界面、解码器和特征计算库，可独立于 Python 和网页服务器运行。
 
 顶部的“中文 / English”可以在接收过程中切换。上次使用的串口、设备地址和语言保存在当前用户的 LocalAppData/ESPectre/CSI Desktop 下。点击“停止预览”会断开本窗口的数据流。
