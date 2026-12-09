@@ -1,6 +1,8 @@
 # CSI Desk
 
-**[下载 Windows x64 桌面端（ZIP，v1.0.0）](https://github.com/lixb123/csi-desk/releases/download/v1.0.0/CSI-Desk-v1.0.0-Windows-x64.zip)** · [查看最新发布](https://github.com/lixb123/csi-desk/releases/latest)
+**[下载 Windows x64 桌面端（ZIP，v1.0.0）](https://github.com/lixb123/csi-desk/releases/download/v1.0.0/CSI-Desk-v1.0.0-Windows-x64.zip)** · **[下载示例回放 ZIP](https://github.com/lixb123/csi-desk/releases/download/v1.0.0/CSI-Desk-Replay-Sample-v1.zip)** · [查看最新发布](https://github.com/lixb123/csi-desk/releases/latest)
+
+没有 ESP32 也可以下载示例体验回放
 
 ## 首次采集
 
