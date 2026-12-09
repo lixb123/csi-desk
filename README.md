@@ -40,6 +40,8 @@
 
 5. **回放采集记录。** 点击「打开采集记录」，进入第 4 步选择的保存目录，打开要回看的那次录制对应的 `CSI-…` 子文件夹，选择其中的 `session.csi.json`。点击「播放」开始回放，可随时暂停或拖动时间轴跳到指定时刻。离线回放无需连接 ESP32。
 
+   **没有 ESP32 也可以试用。** [下载实采回放示例 ZIP（4.944 秒）](https://github.com/lixb123/csi-desk/releases/download/v1.0.0/CSI-Desk-Replay-Sample-v1.zip)，完整解压。在桌面端点击「打开采集记录」，选择 `CSI-Replay-Sample/session.csi.json`，再点击「播放」。
+
    <details>
    <summary>采集回放界面</summary>
 
