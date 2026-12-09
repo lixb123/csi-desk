@@ -1,0 +1,6 @@
+/build/
+/desktop/dist/
+**/managed_components/
+**/sdkconfig.old
+*.csirec
+*.log
