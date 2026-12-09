@@ -4,6 +4,8 @@
 
 没有 ESP32 也可以下载示例体验回放
 
+**简体中文** · [English](README.en.md)
+
 ## 首次采集
 
 1. **下载并解压。** 在 Windows 10/11 x64 上完整解压上方 ZIP，保留 EXE 旁的 `firmware` 文件夹，双击 `ESPectre-CSI.exe`。
